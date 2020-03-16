@@ -19,3 +19,4 @@ Stormwater
 * Determine if a BMP Inlet can be contained within Detention Basin.
 * Check how many Attribute Rules act upon Pipe.
 * What is the asset type code for a Box Culvert?
+* Is a V-Notch Wier a valid device for the stormwater Management Area Tier?
